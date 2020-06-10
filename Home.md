@@ -1,1 +1,1 @@
-1. [Installation](https://github.com/SwatiMaurya08/laravel-notes/wiki/Getting-Started-Installation/_edit)
+1. [Introduction](https://github.com/SwatiMaurya08/laravel-notes/wiki/Introduction)
