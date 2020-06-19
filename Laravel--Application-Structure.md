@@ -9,15 +9,11 @@ The app folder is one of the major folders in Laravel as most of the code is wri
 1. Console - Console folder contains the artisan commands required for Laravel. It contains the commands which are declared with the appropriate signature.
 
 2. Exceptions - Exceptions folder contains the various exception handlers. It handles the exceptions thrown by the Laravel project. The Exceptions directory contains the methods that handle the exceptions.
-
 The Exceptions directory contains the file handle.php that handles all the exceptions.
 
 3. Http - The http folder is a sub-folder of the app folder. It has sub-folders such as controllers, middleware, and requests. Laravel follows the MVC architecture, so http includes controllers, views, and requests.
-
 Where,
-
 **Middleware**: It is a sub-folder of the http directory. It provides a filter mechanism and communication between request and response.
-
 **Requests**: It is a sub-folder of http which includes all the requests of an application.
 
 4. Providers - The Providers directory is used to contain all the service providers that are required to register events for core servers and provides configuration for Laravel application.
