@@ -9,6 +9,28 @@ It ships with tons of utilities and helpers and features built in. For example, 
 it's also secure, lean, and fast. It has a very good performance, and it has security as a key priority, meaning that you can really focus on your code and don't have to worry about security on each possible point, like for example when accessing the database.
 
 
+**What is Laravel?**
+
+Laravel is a PHP framework that uses the MVC architecture.
+
+where,
+
+**Framework**: It is the collection of methods, classes, or files that the programmer uses, and they can also extend its functionality by using their code.
+
+**Architecture**: It is the specific design pattern that the framework follows. Laravel is following the MVC architecture.
+
+
+MVC is divided into three letters shown below:
+
+**M**: 'M' stands for Model. A model is a class that deals with a database. For example, if we have users in an application then we will have users model that deals with a database to query the table of users if we have users model, then we will also have a users table. We conclude from the example that the model is going to have a table for that specific model.
+
+**V**: 'V' stands for View. A view is a class that deals with an HTML. Everything that we can see on the application in the browser is the view or the representation.
+
+**C**: 'C' stands for Controller. A controller is the middle-man that deals with both model and view. A controller is the class that retrieves the data from the model and sends the data to the view class.
+
+Laravel is an open-source PHP framework. It also offers the rich set of functionalities that incorporates the basic features of PHP frameworks such as Codelgniter, Yii, and other programming languages like Ruby on Rails.
+
+
 **Advantages of Laravel**
 
 Laravel offers you the following advantages, when you are designing a web application based on it −
