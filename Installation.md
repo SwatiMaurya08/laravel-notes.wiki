@@ -65,9 +65,12 @@ The remove command is used to uninstall the library or package and remove it fro
 **Following are the steps to download the Composer:**
 
 Step 1 − Visit the following URL and download composer to install it on your system.
-https://getcomposer.org/download/
 
-Step 2 − After the Composer is installed, check the installation by typing the Composer command in the command prompt `php artisan --version`
+`https://getcomposer.org/download/`
+
+Step 2 − After the Composer is installed, check the installation by typing the Composer command in the command prompt 
+
+`php artisan --version`
 
 Step 3 − Create a new directory anywhere in your system for your new Laravel project. After that, move to path where you have created the new directory and type the following command there to install Laravel.
 
