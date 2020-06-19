@@ -13,7 +13,9 @@ The Exceptions directory contains the file handle.php that handles all the excep
 
 3. Http - The http folder is a sub-folder of the app folder. It has sub-folders such as controllers, middleware, and requests. Laravel follows the MVC architecture, so http includes controllers, views, and requests.
 Where,
+
 **Middleware**: It is a sub-folder of the http directory. It provides a filter mechanism and communication between request and response.
+
 **Requests**: It is a sub-folder of http which includes all the requests of an application.
 
 4. Providers - The Providers directory is used to contain all the service providers that are required to register events for core servers and provides configuration for Laravel application.
