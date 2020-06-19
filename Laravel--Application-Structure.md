@@ -32,4 +32,42 @@ The config's directory contains the various configuration files required for the
 
 ## Laravel's Database directory
 
+The database directory holds the database files. It contains sub-folders factories, migrations, and seeds. 
 
+The database directory consists of three sub-folders:
+
+1. **Factories**: The factories folder is used to generate a huge number of data records.
+2. **Migrations**: The migrations folder is used to migrate the database in web application.
+3. **Seeds**: The seeds folder contains the classes used to perform unit testing database.
+
+## Laravel's Public directory
+
+The public directory is a root folder that contains the front controllers used for initializing the Laravel web application. Following are the sub-folders of a public directory:
+
+1. **.htaaccess**: It is used for the server configuration.
+2. **Javascript and CSS**: These files are considered as the main assets of a web application.
+3. **index.php**: This file is used for initializing the web application.
+
+## Laravel's Resource directory
+
+The resource directory holds the files used to enhance the web application. It contains the following sub-folders:
+
+1. **Assets**: This folder contains the files such as LESS and SCSS used for styling the web application.
+2. **Lang**: The lang folder provides configuration for localization or internationalization.
+3. **Views**: The views folder contains html files used to interact with the end-users, and it also plays an important role in MVC architecture.
+
+## Laravel's Storage Directory
+
+The storage directory contains those files which are required frequently when a Laravel project is running. It contains the following folders:
+
+1. **App**: It contains the files which are called frequently.
+2. **Framework**: It contains templates, filed based sessions, and file cache.
+3. **Logs**: This folder tracks the exceptions and error logs.
+
+## Laravel's Test directory
+
+The test directory holds all the automated unit test cases. The naming convention of test classes is camel_case but follow the naming convention according to the functionality of a class.
+
+## Laravel's Vendor directory
+
+The vendor directory contains the composer dependencies, for example, to install Laravel setup, the composer is required. The vendor folder contains all the composer dependencies.
