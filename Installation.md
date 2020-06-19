@@ -58,3 +58,24 @@ The update command is used to update all the libraries or packages from the comp
 4. **remove**
 
 The remove command is used to uninstall the library or package and remove it from the composer.json file.
+
+
+## Steps to download the Composer:
+
+**Following are the steps to download the Composer:**
+
+Step 1 − Visit the following URL and download composer to install it on your system.
+https://getcomposer.org/download/
+
+Step 2 − After the Composer is installed, check the installation by typing the Composer command in the command prompt `php artisan --version`
+
+Step 3 − Create a new directory anywhere in your system for your new Laravel project. After that, move to path where you have created the new directory and type the following command there to install Laravel.
+
+`composer create-project laravel/laravel –-prefer-dist`
+
+Step 4 − The above command will install Laravel in the current directory. Start the Laravel service by executing the following command.
+
+`php artisan serve`
+
+
+
