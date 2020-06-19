@@ -3,3 +3,4 @@
 3. [Laravel Application Structure](https://github.com/SwatiMaurya08/laravel-notes/wiki/Laravel--Application-Structure)
 4. [Laravel Configuration](https://github.com/SwatiMaurya08/laravel-notes/wiki/Laravel-Configuration)
 5. [Architecture Concepts](https://github.com/SwatiMaurya08/laravel-notes/wiki/Architecture-Concepts)
+6. [Laravel Routing](https://github.com/SwatiMaurya08/laravel-notes/wiki/Laravel-Routing)
