@@ -60,3 +60,13 @@ By default, `Route::redirect` returns a 302 status code. You may customize the s
 You may use the `Route::permanentRedirect` method to return a 301 status code:
 
 `Route::permanentRedirect('/here', '/there');`
+
+## View Routes
+
+If your route only needs to return a view, you may use the `Route::view` method. Like the redirect method, this method provides a simple shortcut so that you do not have to define a full route or controller. The view method accepts a URI as its first argument and a view name as its second argument. In addition, you may provide an array of data to pass to the view as an optional third argument:
+
+`Route::view('/welcome', 'welcome');`
+
+`Route::view('/welcome', 'welcome', ['name' => 'Taylor']);`
+
+
