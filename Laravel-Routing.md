@@ -69,4 +69,52 @@ If your route only needs to return a view, you may use the `Route::view` method.
 
 `Route::view('/welcome', 'welcome', ['name' => 'Taylor']);`
 
+## Route Parameters
 
+### Required Parameters
+
+Sometimes you will need to capture segments of the URI within your route. For example, you may need to capture a user's ID from the URL. You may do so by defining route parameters:
+```php
+Route::get('user/{id}', function ($id) {
+    return 'User '.$id;
+});
+```
+You may define as many route parameters as required by your route:
+```php
+Route::get('posts/{post}/comments/{comment}', function ($postId, $commentId) {
+    //
+});
+```
+Route parameters are always encased within `{}` braces and should consist of alphabetic characters, and may not contain a `-` character. Instead of using the - character, use an underscore `(_)`. Route parameters are injected into route callbacks / controllers based on their order - the names of the callback / controller arguments do not matter.
+
+### Optional Parameters
+
+Occasionally you may need to specify a route parameter, but make the presence of that route parameter optional. You may do so by placing a `?` mark after the parameter name. Make sure to give the route's corresponding variable a default value:
+```php
+Route::get('user/{name?}', function ($name = null) {
+    return $name;
+});
+
+Route::get('user/{name?}', function ($name = 'John') {
+    return $name;
+});
+```
+
+### Regular Expression Constraints
+
+You may constrain the format of your route parameters using the where method on a route instance. The where method accepts the name of the parameter and a regular expression defining how the parameter should be constrained:
+```php
+Route::get('user/{name}', function ($name) {
+    //
+})->where('name', '[A-Za-z]+');
+
+
+Route::get('user/{id}', function ($id) {
+    //
+})->where('id', '[0-9]+');
+
+
+Route::get('user/{id}/{name}', function ($id, $name) {
+    //
+})->where(['id' => '[0-9]+', 'name' => '[a-z]+']);
+```
