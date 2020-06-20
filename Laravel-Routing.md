@@ -31,7 +31,7 @@ The router allows you to register routes that respond to any HTTP verb:
 `Route::delete($uri, $callback);`
 `Route::options($uri, $callback);`
 
-Sometimes you may need to register a route that responds to multiple HTTP verbs. You may do so using the match method. Or, you may even register a route that responds to all HTTP verbs using the any method:
+Sometimes you may need to register a route that responds to multiple HTTP verbs. You may do so using the `match` method. Or, you may even register a route that responds to all HTTP verbs using the `any` method:
 ```php
 Route::match(['get', 'post'], '/', function () {
     //
@@ -41,3 +41,17 @@ Route::any('/', function () {
     //
 });
 ```
+
+### Redirect Routes
+
+If you are defining a route that redirects to another URI, you may use the `Route::redirect` method. This method provides a convenient shortcut so that you do not have to define a full route or controller for performing a simple redirect:
+
+`Route::redirect('/here', '/there');`
+
+By default, `Route::redirect` returns a 302 status code. You may customize the status code using the optional third parameter:
+
+`Route::redirect('/here', '/there', 301);`
+
+You may use the `Route::permanentRedirect` method to return a 301 status code:
+
+`Route::permanentRedirect('/here', '/there');`
