@@ -118,3 +118,42 @@ Route::get('user/{id}/{name}', function ($id, $name) {
     //
 })->where(['id' => '[0-9]+', 'name' => '[a-z]+']);
 ```
+
+### Encoded Forward Slashes
+
+The Laravel routing component allows all characters except /. You must explicitly allow / to be part of your placeholder using a where condition regular expression:
+```php
+Route::get('search/{search}', function ($search) {
+    return $search;
+})->where('search', '.*');
+```
+
+### Named Routes
+
+Named routes allow the convenient generation of URLs or redirects for specific routes. You may specify a name for a route by chaining the name method onto the route definition:
+```php
+Route::get('user/profile', function () {
+    //
+})->name('profile');
+```
+You may also specify route names for controller actions:
+
+`Route::get('user/profile', 'UserProfileController@show')->name('profile');`
+
+### Middleware
+
+Middleware acts as a layer between the user and the request. It means that when the user requests the server then the request will pass through the middleware, and then the middleware verifies whether the request is authenticated or not. If the user's request is authenticated then the request is sent to the backend. If the user request is not authenticated, then the middleware will redirect the user to the login screen.
+
+To assign middleware to all routes within a group, you may use the middleware method before defining the group. Middleware are executed in the order they are listed in the array:
+```php
+Route::middleware(['first', 'second'])->group(function () {
+    Route::get('/', function () {
+        // Uses first & second Middleware
+    });
+
+  
+  Route::get('user/profile', function () {
+        // Uses first & second Middleware
+    });
+});
+```
