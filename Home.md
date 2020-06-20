@@ -6,3 +6,4 @@
 6. [Laravel Routing](https://github.com/SwatiMaurya08/laravel-notes/wiki/Laravel-Routing)
 7. [Middleware](https://github.com/SwatiMaurya08/laravel-notes/wiki/Middleware)
 8. [CSRF Protection](https://github.com/SwatiMaurya08/laravel-notes/wiki/CSRF-Protection)
+9. [Controller](https://github.com/SwatiMaurya08/laravel-notes/wiki/Laravel-Controller)
